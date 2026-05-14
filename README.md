@@ -1,0 +1,1 @@
+A Netflix Clone Frontend is a responsive web application built using HTML and CSS that replicates the user interface and browsing experience of Netflix. It features movie banners, categorized content rows, trailers, authentication UI, and a modern streaming-platform design using APIs and dynamic components.
